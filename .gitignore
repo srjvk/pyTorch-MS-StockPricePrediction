@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+execution_log*.txt
+*_executed.ipynb
+*_test.ipynb
+*_final*.ipynb
+
+# Model files and data (uncomment if you don't want to commit these)
+# *.pth
+# *.pt
+# *.h5
+# *.pkl
+# data/
+# models/
+
+# Environment variables
+.env
+.env.local
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
